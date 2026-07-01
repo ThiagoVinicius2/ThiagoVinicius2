@@ -6,11 +6,11 @@
 ---
 
 ## 🎯 Sobre mim
-Analista de Dados & BI com **mais de 10 anos de experiência** em ambientes industriais e de tecnologia, atuando na construção de **soluções analíticas ponta a ponta**.
+Analista de Dados & BI com trajetória de **mais de 10 anos em ambientes industriais**, hoje dedicada à construção de **soluções analíticas ponta a ponta**. Essa bagagem me dá um diferencial raro: entendo o chão de fábrica e o dado que ele gera — traduzo operação em análise.
 
-Sou um dos poucos profissionais do mercado com **domínio avançado nas três principais ferramentas de BI** — **Power BI, Qlik Sense e Looker** — com forte atuação em **SQL, ETL e dados em Cloud (GCP e Azure)**.
+Trabalho com **domínio das três principais ferramentas de BI** (Power BI, Qlik Sense e Looker) e forte atuação em **SQL, ETL e dados em Cloud (GCP e Azure)**.
 
-Trabalho também com **Python, dbt e modelagem dimensional** na construção de pipelines analíticos completos, como demonstro no projeto [oee-analytics-engineering](https://github.com/ThiagoVinicius2/oee-analytics-engineering).
+Construo pipelines analíticos completos com **Python, dbt e modelagem dimensional**, como demonstro no projeto [oee-analytics-engineering](https://github.com/ThiagoVinicius2/oee-analytics-engineering).
 
 ---
 
