@@ -84,9 +84,10 @@ Pipeline de dados *end-to-end* de OEE (Overall Equipment Effectiveness) — do d
 - Dataset de **18 meses, 12 máquinas e ~84 mil eventos** de parada
 
 **📂 Outros projetos**
+- **[sql-esportes](https://github.com/ThiagoVinicius2/sql-esportes)** — Estudo completo de SQL com PostgreSQL: da modelagem (DDL) a window functions, views, transações e triggers, com projeto analítico final
 - **[gravity-data-analyzer](https://github.com/ThiagoVinicius2/gravity-data-analyzer)** — Analisador de CSVs em Python
 - Dashboards de portfólio em Power BI / Qlik / Looker *(em breve)*
-- Estudos de SQL & BigQuery *(em breve)*
+- Estudos de BigQuery *(em breve)*
 
 ---
 
