@@ -1,6 +1,6 @@
 # Thiago Vinicius
 
-**Analytics Engineer | Analista de Dados & BI**
+**Analytics Engineer · Data & BI**
 📍 Curitiba – PR, Brasil
 
 Construo a camada de dados que sustenta a decisão: modelo o warehouse, orquestro o pipeline, testo a qualidade e entrego o número que vira ação.
