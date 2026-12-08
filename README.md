@@ -1,123 +1,77 @@
-# Thiago Vinicius
-
-**Analytics Engineer · Data & BI**
-📍 Curitiba – PR, Brasil
-
-Construo a camada de dados que sustenta a decisão: modelo o warehouse, orquestro o pipeline, testo a qualidade e entrego o número que vira ação.
-
+Thiago Vinicius
+Analytics Engineer · Data & BI
+📍 Curitiba – PR, Brazil
+I build the data layer that decisions rely on: I model the warehouse, orchestrate the pipeline, test data quality, and deliver the number that turns into action.
 ---
-
-## 🎯 Sobre
-
-Antes de dados, passei **10 anos em multinacionais industriais** — Volkswagen, Bosch, Leão/Coca-Cola, KYB, Sumitomo. Venho da Engenharia de Produção, com DMAIC e Lean Six Sigma.
-
-Já estive do outro lado do dashboard: era eu quem dependia do número para decidir e pagava a conta quando ele estava errado.
-
-Meu foco não é gerar relatório. É garantir que o dado tenha o direito de virar decisão.
-
+🎯 About
+Before data, I spent 10 years in industrial multinationals: Volkswagen, Bosch, Leão (Coca-Cola system), KYB and Sumitomo. My background is Production Engineering, with DMAIC and Lean Six Sigma.
+I've been on the other side of the dashboard: I was the one who depended on the number to make a call, and paid the price when it was wrong.
+My focus isn't producing reports. It's making sure the data has earned the right to become a decision.
 ---
-
-## 🛠️ Stack
-
-**Engenharia analítica**
-
+🛠️ Stack
+Analytics engineering
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-`Modelagem dimensional` · `star schema` · `granularidade` · `raw → staging → marts` · `SQL avançado (CTEs, window functions)` · `idempotência` · `testes automatizados`
-
-**Data Warehouse & Cloud**
-
+`Dimensional modeling` · `star schema` · `grain` · `raw → staging → marts` · `advanced SQL (CTEs, window functions)` · `idempotency` · `automated testing`
+Data warehouse & cloud
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-**BI & Visualização**
-
+BI & visualization
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Qlik](https://img.shields.io/badge/Qlik_Sense-009848?style=for-the-badge&logo=qlik&logoColor=white)
 ![Looker](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
-
-**Metodologias**
-
-`Lean Six Sigma` · `DMAIC` · `Scrum` · `Kanban` · `Data Quality` · `Governança de Dados`
-
+Methodologies
+`Lean Six Sigma` · `DMAIC` · `Scrum` · `Kanban` · `Data quality` · `Data governance`
 ---
-
-## 🚀 Projetos
-
-### 🏭 [oee-analytics-engineering](https://github.com/ThiagoVinicius2/oee-analytics-engineering)
-**Pipeline de ponta a ponta de uma fábrica — do dado bruto ao dashboard**
-
-`Python` · `DuckDB` · `dbt` · `Qlik Sense` · `SQL`
-
-18 meses de operação · 12 máquinas · ~84 mil eventos de parada
-
-- ELT completo: geração de dados de um MES simulado → carga no DuckDB → transformação com dbt
-- Modelagem dimensional em star schema: **2 tabelas-fato e 6 dimensões**
-- **24 testes automatizados** de qualidade (chaves, integridade referencial, domínios)
-- Dashboard em Qlik Sense: KPIs de OEE, Pareto de paradas, tendência mensal
-
-> A entrega não foi o dashboard. Foi descobrir que o OEE de 70,7% escondia um gargalo único — Pintura, 57,3% — e que 3 causas concentravam a maior parte das paradas.
-> **Média é o lugar onde a informação vai morrer.**
-
-### 📊 [pipeline-ibge](https://github.com/ThiagoVinicius2/pipeline-ibge)
-**Orquestração com Airflow em stack open source**
-
+🚀 Projects
+🏭 oee-analytics-engineering
+End-to-end pipeline for a factory, from raw data to dashboard
+`Python` · `DuckDB` · `dbt` · `Qlik Sense` · `SQL` · `GitHub Actions`
+18 months of operation · 12 machines · ~84k downtime events
+Full ELT: simulated MES data → load into DuckDB → transformation with dbt
+Dimensional model in a star schema: 2 fact tables and 6 dimensions
+24 automated data quality tests (keys, referential integrity, domains), with CI that fails the build if any test fails
+Qlik Sense dashboard: OEE KPIs, downtime Pareto, monthly trend
+> The deliverable wasn't the dashboard. It was finding that a 70.6% plant OEE was hiding two bottlenecks, Painting at 57.2% and Press 2 at 60.3%, and that 3 stoppage reasons carried more than half of the lost time.
+> **The average is where information goes to die.**
+📊 pipeline-ibge
+Airflow orchestration on an open-source stack
 `Apache Airflow` · `PostgreSQL` · `Python` · `Docker` · `SQL`
-
-5.571 municípios · ~50 mil registros · backfill anual desde 2015
-
-- DAG idempotente: UPSERT nas dimensões, DELETE por ano no fato, chave primária composta
-- Camadas `raw` → `marts` em PostgreSQL, ambiente 100% reproduzível via Docker Compose
-- Retries para absorver rate limiting das APIs públicas do IBGE
-
-> O problema mais interessante não era técnico: as estimativas mudaram de base após o Censo de 2022. Comparar 2021 com 2024 faz São Paulo "perder" 675 mil habitantes — variação que nunca existiu. Resolvi na modelagem, com `PARTITION BY` sobre a série metodológica.
-> **Pipeline que entrega número errado com confiança é pior que pipeline quebrado. O quebrado avisa.**
-
-### ⚽ [sql-esportes](https://github.com/ThiagoVinicius2/sql-esportes)
-**Base analítica em PostgreSQL — da modelagem aos triggers**
-
+5,571 municipalities · ~50k records · annual backfill since 2015
+Idempotent DAG: UPSERT on dimensions, DELETE by year on the fact table, composite primary key
+`raw` → `marts` layers in PostgreSQL, fully reproducible environment with Docker Compose
+Retries to absorb rate limiting from IBGE's public APIs
+> The most interesting problem wasn't technical: population estimates changed their baseline after the 2022 Census. Comparing 2021 with 2024 makes São Paulo "lose" 675k inhabitants, a change that never happened. I solved it in the model, with `PARTITION BY` over the methodological series.
+> **A pipeline that confidently delivers the wrong number is worse than a broken one. The broken one warns you.**
+⚽ sql-esportes
+Analytical database in PostgreSQL, from modeling to triggers
 `PostgreSQL` · `SQL` · `Docker` · `PL/pgSQL`
-
-- 5 tabelas normalizadas com integridade referencial por FK
-- 11 módulos: DDL, joins, CTEs, window functions, views, índices e EXPLAIN, transações, funções e triggers
-- Consulta final que gera a tabela de classificação completa em uma única query
-
+5 normalized tables with referential integrity through foreign keys
+11 modules: DDL, joins, CTEs, window functions, views, indexes and EXPLAIN, transactions, functions and triggers
+A final query that builds the full league standings table in a single statement
 ---
-
-## 💼 Experiência atual
-
-**Analista de Dados & BI @ Basis Tecnologia da Informação** *(2026 – Atual)*
-
-- Transformações SQL modulares em camadas (staging → intermediate → marts) integrando **5 fontes distintas**, com modelagem dimensional, testes de qualidade e documentação técnica
-- Datasets analíticos de até **20 milhões de linhas**, com foco em performance e confiabilidade na camada de consumo
-- Automação de tratamentos e validações com Python e SQL: rotina de **4h/semana passou a rodar em 15min**
-
-> Histórico completo no [LinkedIn](https://www.linkedin.com/in/thiagovinicius1).
-
+💼 Current role
+Data & BI Analyst @ Basis Tecnologia da Informação (2026 – present)
+Remodel source tables that arrive poorly structured into clean star schemas in the Qlik Sense load script, fixing grain, keys and duplicates before data reaches the dashboards
+Integrate 5 sources into analytical models of up to 20 million rows, with validation checks before publishing
+Automated data cleaning and validation with Python and SQL: a 4h/week routine now runs in 15 min
+Before that: BI Analyst @ Quality Digital, building analytical SQL models on Google BigQuery.
+> Full history on [LinkedIn](https://www.linkedin.com/in/thiagovinicius1).
 ---
-
-## 🎓 Formação
-
-- **Pós-graduação em Análise de Dados para Tomada de Decisão** — PUC-PR (2024–2025)
-- **Engenharia de Produção** — Universidade Positivo (2018–2023)
-- **Técnico em Mecânica Industrial** — SENAI/PR (2013–2015)
-
-Inglês avançado para ambientes corporativos globais.
-
+🎓 Education
+Postgraduate Diploma in Data Analysis for Decision-Making — PUC-PR (2024–2025)
+B.Eng. in Production Engineering — Universidade Positivo (2018–2023)
+Technical Degree in Industrial Mechanics — SENAI/PR (2013–2015)
+Professional working English · Native Portuguese.
 ---
-
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiagovinicius1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiagoo_2662@outlook.com)
-
+📫 Contact
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)
+![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)
 ---
-
-*Se sua empresa tem dado de operação e ninguém confia no número, provavelmente é comigo mesmo.*
+If your company has operational data and nobody trusts the number, I'm probably your person.
